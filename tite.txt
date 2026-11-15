@@ -2,24 +2,31 @@
   "menu_title": "SYSTEM SELECT",
   "systems": [
     {
-      "name": "KIEL LUXE",
+      "name": "OVERLOAD V2",
       "status": "ONLINE",
       "lib_name": "libkielhax.so",
       "download_url": "https://kielpromax.x10.mx/Farlight/libkielhax.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "KEAPATOOTIE FREE [WITH SKINHACKS]",
+      "name": "OVERLOAD V2",
       "status": "ONLINE",
-      "lib_name": "libtranquility.so",
-      "download_url": "https://keapatootie.x10.mx/AgonyLib/libanguish.so",
+      "lib_name": "libkielhaxv2.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/libkielhaxv2.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "KEAPATOOTIE FREE [NO SKINHACKS]",
-      "status": "MAINTENANCE",
-      "lib_name": "libtranquility.so",
-      "download_url": "https://keapatootie.x10.mx/AgonyLib/libtranquility.so",
+      "name": "TEST",
+      "status": "ONLINE",
+      "lib_name": "libtt.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/libtt.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "V2 COMPLETE",
+      "status": "ONLINE",
+      "lib_name": "libv2.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/libv2.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     }
   ]
