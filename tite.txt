@@ -1,36 +1,26 @@
 {
-    "systems": [
-        {
-            "name": "CALL OF DUTY",
-            "status": "ONLINE",
-            "game_activity": "com.garena.game.codm",
-            "logo": "https://raw.githubusercontent.com/X3-RO/testdd/refs/heads/main/4c91b95a589c61e4f0b9fc0302a0addd.jpg",
-            "libs": [
-                {
-                    "name": "OVERLOAD V1",
-                    "download_url": "https://kielpromax.x10.mx/Farlight/libkielhax.so"
-                },
-                {
-                    "name": "KIELHAX DELUXE",
-                    "download_url": "https://imezekiel.x10.mx/Farlight/libkielhaxdeluxe.so"
-                },
-                {
-                    "name": "KIELHAX LOWEND",
-                    "download_url": "https://imezekiel.x10.mx/Farlight/libkielhaxlowend.so"
-                }
-            ]
-        },
-        {
-            "name": "BLOOD STRIKE",
-            "status": "ONLINE",
-            "game_activity": "com.netease.bloodstrike.unity.MainActivity",
-            "logo": "https://raw.githubusercontent.com/X3-RO/testdd/refs/heads/main/b23ec8eaa31eb1e679e9a88509adb3f5.jpg",
-            "libs": [
-                {
-                    "name": "KIELHAX BLOODSTRIKE",
-                    "download_url": "https://imezekiel.x10.mx/Farlight/libkielhaxbloodstrike.so"
-                }
-            ]
-        }
-    ]
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "KIEL LUXE",
+      "status": "ONLINE",
+      "lib_name": "libkielhax.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/libkielhax.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "KEAPATOOTIE FREE [WITH SKINHACKS]",
+      "status": "ONLINE",
+      "lib_name": "libtranquility.so",
+      "download_url": "https://keapatootie.x10.mx/AgonyLib/libanguish.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "KEAPATOOTIE FREE [NO SKINHACKS]",
+      "status": "MAINTENANCE",
+      "lib_name": "libtranquility.so",
+      "download_url": "https://keapatootie.x10.mx/AgonyLib/libtranquility.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
 }
