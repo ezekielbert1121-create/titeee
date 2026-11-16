@@ -1,0 +1,12 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "NEILVEIN COMPLETE",
+      "status": "ONLINE",
+      "lib_name": "libneil.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/libneil.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
