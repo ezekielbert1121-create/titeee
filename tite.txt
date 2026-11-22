@@ -2,7 +2,7 @@
   "menu_title": "SYSTEM SELECT",
   "systems": [
     {
-      "name": "OVERLOAD V2",
+      "name": "OVERLOAD V1",
       "status": "ONLINE",
       "lib_name": "libkielhax.so",
       "download_url": "https://kielpromax.x10.mx/Farlight/libkielhax.so",
