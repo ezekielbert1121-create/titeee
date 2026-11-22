@@ -16,13 +16,6 @@
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "TEST",
-      "status": "ONLINE",
-      "lib_name": "libtt.so",
-      "download_url": "https://kielpromax.x10.mx/Farlight/libtt.so",
-      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
-    },
-    {
       "name": "V2 COMPLETE",
       "status": "ONLINE",
       "lib_name": "libv2.so",
