@@ -21,6 +21,13 @@
       "lib_name": "libv2.so",
       "download_url": "https://kielpromax.x10.mx/Farlight/libv2.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "FOR KIEL ONLY",
+      "status": "ONLINE",
+      "lib_name": "lib1.so",
+      "download_url": "https://kielpromax.x10.mx/Farlight/lib1.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     }
   ]
 }
